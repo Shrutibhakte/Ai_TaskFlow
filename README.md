@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FocusFlow — AI-Powered Task & Productivity Management System
 
 A full-stack React + Node/Express + MongoDB task manager based on the three supplied project screenshots.
@@ -31,3 +32,6 @@ All `/api/tasks` endpoints require `Authorization: Bearer <JWT>`.
 The task-breakdown route is a mock implementation and is intentionally labelled as such in the UI. To meet a live-AI requirement, replace that route's local `steps` array with a server-side call to your chosen AI provider. Store the provider key only in `backend/.env`, validate the response, and never expose the key in React or GitHub.
 
 
+=======
+# Ai_TaskFlow
+>>>>>>> 17a8352c4062687a1750f7d6b1d366e5fa057036
